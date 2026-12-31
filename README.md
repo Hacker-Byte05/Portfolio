@@ -6,9 +6,11 @@ A personal portfolio website introducing **Manas Pathak**, his learning journey,
 
 ## Live Website
 
-Add your deployed website URL here once it is published.
+[Visit my portfolio](https://manaspathak-portfolio.vercel.app/)
 
 ## Preview
+
+**Live preview:** [https://manaspathak-portfolio.vercel.app/](https://manaspathak-portfolio.vercel.app/)
 
 The portfolio includes:
 
